@@ -1,0 +1,4 @@
+shipment_id,origin_id,dest_id,volume,weight,earliest_pickup,latest_delivery
+S1,F1,C1,10,100,2025-11-01 08:00,2025-11-01 18:00
+S2,F1,C2,8,80,2025-11-01 09:00,2025-11-01 17:00
+S3,F2,C3,12,120,2025-11-01 08:00,2025-11-01 20:00
